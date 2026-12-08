@@ -8,7 +8,7 @@ positions:
 #   logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
 - name: Ph.D.
 - name: Orange University
-  logo: /assets/images/badges/Orange.png
+  logo: /assets/images/badges/Orange_small.png
 
 
 email: "your@email.com"
@@ -42,7 +42,7 @@ short_bio: >-
     Originating from Dorothy's in-game design, Doro was created by simplifying her head into a highly stylized form featuring large round eyes and expressive, multifaceted facial expressions, which are a hallmark of the character.
   </p>
 
-portrait_url: /assets/images/photos/portrait.png
+portrait_url: /assets/images/photos/portrait.webp
 portrait_caption: >-
   Doro tearfully eating an orange.
 education:
@@ -57,7 +57,7 @@ education:
 #   position: B.S. in Computer Science
 #   date: Sep. 2019 - Jul. 2021
 - name: Orange University
-  logo: /assets/images/badges/Orange.png
+  logo: /assets/images/badges/Orange_small.png
   position: Ph.D. in Orange Science
   date: Sep. 2023 - Jul. 2026
 
