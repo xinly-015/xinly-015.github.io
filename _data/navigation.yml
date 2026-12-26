@@ -9,3 +9,5 @@ pages:
   url: /blog
 - name: Showcase
   url: /showcase
+- name: Apps
+  url: /apps
